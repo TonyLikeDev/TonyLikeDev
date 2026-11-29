@@ -1,19 +1,19 @@
-<h1 align="center">Hi 👋, I'm Tony!</h1>
+<h1 align="center">Hi, I'm Tony!</h1>
 <h3 align="center">I'm majoring in Computer Science and Engineering with a great passion for learning new things every day and base on that to create thing that is the best for the community!</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=tonylikedev&label=Profile%20views&color=0e75b6&style=flat" alt="tonylikedev" /> </p>
 
 <!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dangcongkhai" alt="dangcongkhai" /></a> </p> -->
 
-- 🌱 I’m currently learning **Full-stack Development**
+-  I’m currently learning **Full-stack Development**
 
-- 🎯 My goal is **to build applications that bringing in value!**
+-  My goal is **to build applications that bringing in value!**
 
-- 📫 How to reach me **tonyhoangnguyen.work@gmail.com**
+-  How to reach me **tonyhoangnguyen.work@gmail.com**
 
-- 📄 Know about my experiences [here](https://tonylikedev.github.io/TonyPortfolio/)
+-  Know about my experiences [here](https://tonylikedev.github.io/TonyPortfolio/)
 
-- ⚡ Fun fact:  **I'm passionate about AI, Software Engineering, and different technology paths. I'm quite dumb at exercise and lots of other stuffs but I'm trying to be better 🤗!**
+-  Fun fact:  **I'm passionate about AI, Software Engineering, and different technology paths. I'm quite dumb at exercise and lots of other stuffs but I'm trying to be better 🤗!**
 
 
 <h3 align="left">Languages and Tools:</h3>
